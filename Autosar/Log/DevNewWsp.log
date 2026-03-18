@@ -1,0 +1,15 @@
+﻿15 Dec 2025 19:34:51 - Saving file AdminDataTemplates.xml (D:\AutosarProject\BMS\Config\Developer\AdminDataTemplates.xml)
+15 Dec 2025 19:34:51 - Saving file BMS.dcf (D:\AutosarProject\BMS\Config\Developer\BMS.dcf)
+15 Dec 2025 19:34:51 - Start import
+15 Dec 2025 19:34:51 - Importing file (E:\AutomotivaSoftware\autusar_tool\Davinci\Bin\Predefines\StandardPackages_AR4.arxml).
+15 Dec 2025 19:34:51 - Importing file (E:\AutomotivaSoftware\autusar_tool\Davinci\Bin\Predefines\ServicePortInterfaces_4.3.1.arxml).
+15 Dec 2025 19:34:51 - Importing file (E:\AutomotivaSoftware\autusar_tool\Davinci\Bin\Predefines\ApplicationPortInterfaces_4.3.1.arxml).
+15 Dec 2025 19:34:51 - Importing file (D:\AutosarProject\BMS\Config\AUTOSAR\PlatformTypes_AR4.arxml).
+15 Dec 2025 19:34:51 - Merging imported data
+15 Dec 2025 19:34:53 - Finished import
+15 Dec 2025 19:34:53 - Saving file ProfileSettings.xml (D:\AutosarProject\BMS\Config\Developer\ProfileSettings.xml)
+15 Dec 2025 19:34:53 - Saving file Packages.arxml (D:\AutosarProject\BMS\Config\Developer\Packages.arxml)
+15 Dec 2025 19:34:53 - Saving file DataTypes.arxml (D:\AutosarProject\BMS\Config\Developer\DataTypes.arxml)
+15 Dec 2025 19:34:53 - Saving file PortInterfaces.arxml (D:\AutosarProject\BMS\Config\Developer\PortInterfaces.arxml)
+15 Dec 2025 19:34:53 - Saving file BMS.arxml (D:\AutosarProject\BMS\Config\Developer\ECUProjects\BMS.arxml)
+15 Dec 2025 19:34:53 - Saving file BMS.dcf (D:\AutosarProject\BMS\Config\Developer\BMS.dcf)

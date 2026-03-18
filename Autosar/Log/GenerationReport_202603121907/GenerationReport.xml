@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<DaVinciExecutionReport name="Generation Execution Report">
+    <ValidationResults fatalerrors="0" errors="0" warnings="1" improvements="0" infos="0">
+        <ValidationResultId id="95353" message="EcuC module not active" origin="Cfg">
+            <ValidationResult severity="Warning" ondemandresult="false">
+                <Description>/ActiveEcuC/Rte Init Functions are defined but cannot be included into the EcuC module because the EcuC module is not active. Please activate the EcuC module in the Project Settings Editor.</Description>
+                <ErroneousCEs>
+                    <CE>
+                        <Definition>/[ANY]/EcuC</Definition>
+                        <Type></Type>
+                    </CE>
+                    <CE>
+                        <Object>/ActiveEcuC/Rte</Object>
+                        <Definition>/MICROSAR/Rte</Definition>
+                        <Type>moduleConfiguration</Type>
+                    </CE>
+                </ErroneousCEs>
+            </ValidationResult>
+        </ValidationResultId>
+    </ValidationResults>
+    <GenerationProcessResult result="SUCCESSFUL" lastexecutiontime="2026-03-12 19:07:39" lastexecutionduration="15.32">
+        <GenerationResult generationtype="GENERATOR">
+            <Name>Rte</Name>
+            <State>SUCCESSFUL</State>
+            <Phases>
+                <Phase type="CALCULATION" state="SUCCESSFUL"/>
+                <Phase type="VALIDATION" state="SUCCESSFUL"/>
+                <Phase type="GENERATION" state="SUCCESSFUL">
+                    <GeneratedFiles>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_BAL.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_CHRG.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_DIAG.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_HVM.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_ISH.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_OSH.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_SAFT.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_SOC.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_SOH.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_SOP.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_THM.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_BAL_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_CHRG_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_DIAG_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_HVM_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_ISH_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_OSH_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_SAFT_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_SOC_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_SOH_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_SOP_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\Rte_THM_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_Main.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_Type.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_DataHandleType.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_Hook.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_Cfg.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_Cbk.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\BAL_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\CHRG_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\DIAG_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\HVM_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\ISH_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\OSH_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\SAFT_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\SOC_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\SOH_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\SOP_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Components\THM_MemMap.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_Compiler_Cfg.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\mak\Rte_cfg.mak</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\mak\Rte_check.mak</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\mak\Rte_defs.mak</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\mak\Rte_rules.mak</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte.oil</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\Rte_Needs.ecuc.arxml</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\LdCom_Cfg.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\Com_Cfg.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TestControl.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_BAL.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_CHRG.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_DIAG.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_HVM.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_ISH.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_OSH.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_SAFT.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_SOC.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_SOH.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_SOP.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_THM.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_BAL.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_CHRG.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_DIAG.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_HVM.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_ISH.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_OSH.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_SAFT.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_SOC.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_SOH.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_SOP.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\TSC_THM.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\Os_Cfg.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\NvM_Cfg.h</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\BAL.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\CHRG.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\DIAG.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\HVM.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\ISH.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\OSH.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\SAFT.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\SOC.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\SOH.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\SOP.c</File>
+                        <File generationinfo="FILE_CREATED">D:\AutosarProject\Autosar\Appl\GenData\RteAnalyzer\Source\THM.c</File>
+                    </GeneratedFiles>
+                </Phase>
+            </Phases>
+            <Generator>
+                <Name>MICROSAR RTE Generator</Name>
+                <Version>4.19.0</Version>
+                <MSN>Rte</MSN>
+                <Definition>/MICROSAR/Rte</Definition>
+            </Generator>
+            <ModulConfigurations>
+                <ModuleConfiguration>
+                    <Name>Rte</Name>
+                    <Definition>/MICROSAR/Rte</Definition>
+                    <ObjectLink>/ActiveEcuC/Rte</ObjectLink>
+                    <ConfigurationVariant>VARIANT_PRE_COMPILE</ConfigurationVariant>
+                    <SupportsPostBuildVariance>false</SupportsPostBuildVariance>
+                </ModuleConfiguration>
+            </ModulConfigurations>
+        </GenerationResult>
+    </GenerationProcessResult>
+</DaVinciExecutionReport>

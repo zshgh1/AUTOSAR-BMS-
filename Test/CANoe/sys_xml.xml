@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<systemvariables version="4">
+  <namespace name="" comment="" interface="">
+    <namespace name="Test_PC" comment="" interface="">
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="AirCmprActSpd" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="Bat12VPwrVolt" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="12" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="BatPwrEnCmd" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0">
+        <valuetable name="PWRENCMD" definesMinMax="false">
+          <valuetableentry value="0" lowerBound="0" upperBound="0" description="DEFAULT" displayString="DEFAULT" />
+          <valuetableentry value="1" lowerBound="1" upperBound="1" description="PWRDWN" displayString="PWRDWN" />
+          <valuetableentry value="2" lowerBound="2" upperBound="2" description="NRMPWRUP" displayString="NRMPWRUP" />
+          <valuetableentry value="3" lowerBound="3" upperBound="3" description="FRCPWRUP" displayString="FRCPWRUP" />
+        </valuetable>
+      </variable>
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="BatVolt" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="354.3" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="BatVoltLinkCellVoltSwt" comment="" bitcount="32" isSigned="false" encoding="65001" type="int" startValue="1" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="BMSIniRdyFlg" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0">
+        <valuetable name="INIRDYFLG" definesMinMax="false">
+          <valuetableentry value="0" lowerBound="0" upperBound="0" description="DEFAULT" displayString="DEFAULT" />
+          <valuetableentry value="1" lowerBound="1" upperBound="1" description="FAIL" displayString="FAIL" />
+          <valuetableentry value="2" lowerBound="2" upperBound="2" description="OK" displayString="OK" />
+        </valuetable>
+      </variable>
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="BusCurr" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="BusVolt" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="CellTemp" comment="" bitcount="64" isSigned="true" encoding="65001" type="floatarray" arrayLength="8" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="CellVolt" comment="" bitcount="64" isSigned="true" encoding="65001" type="floatarray" arrayLength="96" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="CellVoltMeasErrFlg" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="CldCtrtCrnk" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0">
+        <valuetable name="CLDCRNK" definesMinMax="false">
+          <valuetableentry value="0" lowerBound="0" upperBound="0" description="INIT" displayString="INIT" />
+          <valuetableentry value="1" lowerBound="1" upperBound="1" description="STRTOK" displayString="STRTOK" />
+          <valuetableentry value="2" lowerBound="2" upperBound="2" description="STRTING" displayString="STRTING" />
+          <valuetableentry value="3" lowerBound="3" upperBound="3" description="REQSTRT" displayString="REQSTRT" />
+        </valuetable>
+      </variable>
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="CrosVolt" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="CrshFlg" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1">
+        <valuetable name="FLAG" definesMinMax="false">
+          <valuetableentry value="0" lowerBound="0" upperBound="0" description="FALSE" displayString="FALSE" />
+          <valuetableentry value="1" lowerBound="1" upperBound="1" description="TRUE" displayString="TRUE" />
+        </valuetable>
+      </variable>
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="CurrHallBig" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="CurrHallSmll" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="EEPErrFlg" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="FanActLvl" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0">
+        <valuetable name="FANACTLVL" definesMinMax="false">
+          <valuetableentry value="0" lowerBound="0" upperBound="0" description="OFF" displayString="OFF" />
+          <valuetableentry value="1" lowerBound="1" upperBound="1" description="LOWSPD" displayString="LOWSPD" />
+          <valuetableentry value="2" lowerBound="2" upperBound="2" description="MIDSPD" displayString="MIDSPD" />
+          <valuetableentry value="3" lowerBound="3" upperBound="3" description="HIGHSPD" displayString="HIGHSPD" />
+        </valuetable>
+      </variable>
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="HallPwrVolt" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="HVILSt" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="1" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1">
+        <valuetable name="FLAG" definesMinMax="false">
+          <valuetableentry value="0" lowerBound="0" upperBound="0" description="FALSE" displayString="FALSE" />
+          <valuetableentry value="1" lowerBound="1" upperBound="1" description="TRUE" displayString="TRUE" />
+        </valuetable>
+      </variable>
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="HVOffTmSum" comment="" bitcount="32" isSigned="false" encoding="65001" type="int" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="IgnVolt" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="InsulnResist" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="65535" minValue="0" minValuePhys="0" maxValue="65535" maxValuePhys="65535" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="InWtTemp" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="25" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="Key" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1">
+        <valuetable name="KEY" definesMinMax="false">
+          <valuetableentry value="0" lowerBound="0" upperBound="0" description="OFF" displayString="OFF" />
+          <valuetableentry value="1" lowerBound="1" upperBound="1" description="ON" displayString="ON" />
+        </valuetable>
+      </variable>
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="NegRlyCurr" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="NvMCANSOC" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="50" minValue="0" minValuePhys="0" maxValue="100" maxValuePhys="100" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="NvMCorSOCFlg" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="NvMInsdSOC" comment="" bitcount="32" isSigned="false" encoding="65001" type="int" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="NvMSOHmAh" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="OutCarTemp" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="25" minValue="-128" minValuePhys="-128" maxValue="127" maxValuePhys="127" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="OutWtTemp" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="25" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="PackVoltMeasErrFlg" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="PCBNegTemp" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="25" minValue="-128" minValuePhys="-128" maxValue="127" maxValuePhys="127" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="PCBPosTemp" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="25" minValue="-128" minValuePhys="-128" maxValue="127" maxValuePhys="127" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="PDUVolt" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="PmpPWMDC" comment="" bitcount="32" isSigned="false" encoding="65001" type="int" minValue="0" minValuePhys="0" maxValue="100" maxValuePhys="100" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="PosRlyCurr" comment="" bitcount="64" isSigned="true" encoding="65001" type="float" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="Rly12VPwrVolt" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="TempSensAllErrFlg" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="TempSensErrFlg" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="VehSpd" comment="" bitcount="32" isSigned="false" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="255" maxValuePhys="255" />
+      <variable anlyzLocal="2" readOnly="false" valueSequence="false" unit="" name="WtchDogRst" comment="" bitcount="32" isSigned="true" encoding="65001" type="int" startValue="0" minValue="0" minValuePhys="0" maxValue="1" maxValuePhys="1" />
+    </namespace>
+  </namespace>
+</systemvariables>

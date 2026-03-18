@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Settings>
+    <Settings Name="CFG5_GUI_SETTING">
+        <Settings Name="com.vector.cfg.dom.runtimesys.taskmapping.assistant">
+            <Setting Value="true" Name="combineAllFunctionTriggersOfAFunction"/>
+            <Setting Value="false" Name="dontShowFunctionsWhereMappingIsOptional"/>
+            <Setting Value="false" Name="showUnmappedFunctionsOnly"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.ecucomponent.parts.ApplicationComponentsGridPart">
+            <Setting Value="0,1,2,3,4,5,6,7," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:20,1:95,2:185,3:281,4:592,5:309,6:161,7:335," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.ecucomponent.parts.ApplicationPortsGrid">
+            <Setting Value="0,1,2,3,4,5,6,7," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:21,1:284,2:132,3:327,4:263,5:237,6:168,7:163," Name="nattable.BODY.columnWidth.sizes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.ecucomponent.parts.ECUCompositionDataMappingsGrid">
+            <Setting Value="0,1,2,3,4,5,6,7,8,9,10," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:21,1:292,2:229,3:116,4:274,5:115,6:106,7:96,8:74,9:90,10:89," Name="nattable.BODY.columnWidth.sizes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.ecucomponent.parts.ExclusiveAreaImplGrid">
+            <Setting Value="0,1,2,3," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:20,1:88,2:174,3:144," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.ecucomponent.parts.MemoryMappingGrid">
+            <Setting Value="0,1,2,3,4,5,6," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:20,1:88,2:78,3:119,4:93,5:110,6:192," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.ecucomponent.parts.ServicePortsGrid">
+            <Setting Value="0,1,2,3,4," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:20,1:163,2:327,3:261,4:237," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.shared.taskmapping.OSTaskMappingsGridPart">
+            <Setting Value="0,1,2,3,4,5,6,7,8,9," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:21,1:202,2:184,3:190,4:184,5:223,6:106,7:232,8:237,9:288," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.shared.taskmapping.TaskMappingsGridPart">
+            <Setting Value="0,1,2,3,4,5,6,7,8,9,10," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:21,1:201,2:183,3:189,4:166,5:222,6:153,7:105,8:231,9:236,10:287," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.dom.runtimesys.ui.editor.internal.taskmapping.parts.TaskMappingGridPart">
+            <Setting Value="0,1,2,3,4," Name="nattable.BODY.BODY.columnIndexOrder"/>
+            <Setting Value="0:91,1:266,2:266,3:266,4:266," Name="nattable.BODY.BODY.columnWidth.sizes"/>
+            <Setting Value="0:91,1:266,2:266,3:266,4:266," Name="nattable.BODY.FOOT_SUMMARY_REGION.columnWidth.sizes"/>
+            <Setting Value="0:91,1:266,2:266,3:266,4:266," Name="nattable.BODY.HEAD_SUMMARY_REGION.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="0" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.app.dvcfg.views.validation.validationview.hideack">
+            <Setting Value="false" Name="buttonStateAck"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.app.dvcfg.views.validation.validationview.hideerror">
+            <Setting Value="false" Name="buttonStateError"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.app.dvcfg.views.validation.validationview.hideinfo">
+            <Setting Value="false" Name="buttonStateInfo"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.app.dvcfg.views.validation.validationview.hidewarn">
+            <Setting Value="false" Name="buttonStateWarn"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.app.views.validation.table.ValidationViewTable">
+            <Setting Value="0,1,2," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:250,1:500,2:250," Name="nattable.BODY.columnWidth.sizes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.gce.internal.GCETable.MICROSAR.Os.OsCore">
+            <Setting Value="0,1,2,3,4,5,6,7,8,9,10,11," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:20,1:107,2:198,3:196,4:178,5:166,6:180,7:228,8:198,9:201,10:270,11:309," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.gce.internal.GCETable.MICROSAR.Os.OsEvent">
+            <Setting Value="0,1,2," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:20,1:114,2:134," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.gce.internal.GCETable.MICROSAR.Os.OsResource">
+            <Setting Value="0,1,2,3,4," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:20,1:145,2:292,3:194,4:309," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+        <Settings Name="com.vector.cfg.gui.gce.internal.GCETable.MICROSAR.Os.OsTask">
+            <Setting Value="0,1,2,3,4,5,6,7,8,9,10,11,12," Name="nattable.BODY.columnIndexOrder"/>
+            <Setting Value="0:20,1:178,2:166,3:329,4:142,5:157,6:196,7:219,8:121,9:156,10:270,11:159,12:190," Name="nattable.BODY.columnWidth.sizes"/>
+            <Setting Value="ASC" Name="nattable.sortDirections"/>
+            <Setting Value="1" Name="nattable.sortIndexes"/>
+        </Settings>
+    </Settings>
+    <Settings Name="com.vector.cfg.consistency.internal.executer.BackgroundValidationExecuter">
+        <Setting Value="rO0ABXNyABFqYXZhLnV0aWwuSGFzaE1hcAUH2sHDFmDRAwACRgAKbG9hZEZhY3RvckkACXRocmVz&#xA;aG9sZHhwP0AAAAAAADB3CAAAAEAAAAAgdAA9Y29tLnZlY3Rvci5jZmcuZ2VuLk9zX0NvcmVHZW43&#xA;LnZhbGlkYXRpb24uT3NDb3JlQ29yZVZhbGlkYXRvcnNyAA5qYXZhLmxhbmcuTG9uZzuL5JDMjyPf&#xA;AgABSgAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHAAAAAABAAAAHQAUGNv&#xA;bS52ZWN0b3IuY2ZnLnZhbGlkYXRpb24uYmFzaWNydWxlcy5tc3IuaW50ZXJuYWwucmVmZXJlbmNl&#xA;Y2hlY2suUmVmZXJlbmNlQ2hlY2syc3EAfgADAAAAAAEAAAB0AD5jb20udmVjdG9yLmNmZy5nZW4u&#xA;T3NfQ29yZUdlbjcudmFsaWRhdGlvbi5Pc0NvcmVDb3Jlc1ZhbGlkYXRvcnNxAH4AAwAAAAAMAAAA&#xA;dABoY29tLnZlY3Rvci5jZmcubW9kZWwuc2VydmljZXMuaW50ZXJuYWwuYnN3aW50YmVoYXZpb3Iu&#xA;ZGF0YWRlc2MudmFsaWRhdGlvbi5PYnNvbGV0ZU1jU3VwcG9ydERhdGFWYWxpZGF0b3JzcQB+AAMA&#xA;AAAABgAAAHQAT2NvbS52ZWN0b3IuY2ZnLnZhbGlkYXRpb24uYmFzaWNydWxlcy5tc3IuaW50ZXJu&#xA;YWwuYmFzZXZhbHVlY2hlY2suQmFzZVZhbHVlQ2hlY2tzcQB+AAMAAAAAAgAAAHQARGNvbS52ZWN0&#xA;b3IuY2ZnLmdlbi5Pc19Db3JlR2VuNy52YWxpZGF0aW9uLk9zQ29yZUFwcGxpY2F0aW9uVmFsaWRh&#xA;dG9yc3EAfgADAAAAAAwAAAB0ADtjb20udmVjdG9yLmNmZy5nZW4uT3NfQ29yZUdlbjcudmFsaWRh&#xA;dGlvbi5Pc0NvcmVPU1ZhbGlkYXRvcnNxAH4AAwAAAAABAAAAdABCY29tLnZlY3Rvci5jZmcuZ2Vu&#xA;Lk9zX0NvcmVHZW43LnZhbGlkYXRpb24uT3NQdWJsaXNoZWRJbmZvVmFsaWRhdG9yc3EAfgADAAAA&#xA;AAMAAAB0AENjb20udmVjdG9yLmNmZy5tb2RlbC5zd2N0ZW1wbGF0ZXMuaW50ZXJuYWwudmFsaWRh&#xA;dGlvbi5Td2NWYWxpZGF0aW9uc3EAfgADAAAAAN4AAAB0AEpjb20udmVjdG9yLmNmZy5nZW4uT3Nf&#xA;Q29yZUdlbjcudmFsaWRhdGlvbi5Pc0NvcmVBcHBsaWNhdGlvblN5c3RlbVZhbGlkYXRvcnNxAH4A&#xA;AwAAAAABAAAAdABXY29tLnZlY3Rvci5jZmcubW9kZWwuc3lzZGVzYy5pbnRlcm5hbC5jb21wb25l&#xA;bnRzLnZhbGlkYXRpb24uQ29tcG9uZW50UG9ydFZhbGlkYXRpb25SdWxlc3EAfgADAAAAAAcAAAB0&#xA;AEljb20udmVjdG9yLmNmZy5tb2RlbC5zeXNkZXNjLnR5cGVzLnZhbGlkYXRpb24uQ29tcG9uZW50&#xA;VHlwZVZhbGlkYXRpb25SdWxlc3EAfgADAAAAABAAAAB0AE1jb20udmVjdG9yLmNmZy5tb2RlbC5z&#xA;eXNkZXNjLmRhdGFtYXBwaW5nLnZhbGlkYXRpb24uRGF0YU1hcHBpbmdWYWxpZGF0aW9uUnVsZXNx&#xA;AH4AAwAAAAAvAAAAdABnY29tLnZlY3Rvci5jZmcubW9kZWwuc3lzZGVzYy5pbnRlcm5hbC5lb2Mu&#xA;dmFsaWRhdGlvbi5UYXNrTWFwcGluZzJFeGVjdXRpb25PcmRlckNvbnN0cmFpbnRWYWxpZGF0aW9u&#xA;UnVsZXNxAH4AAwAAAAAdAAAAdAA8Y29tLnZlY3Rvci5jZmcuZG9tLmJhc2UudWkuZGV0LnZhbGlk&#xA;YXRpb24uRGV0QWN0aXZhdGlvbkNoZWNrc3EAfgADAAAAAAEAAAB0AE9jb20udmVjdG9yLmNmZy5k&#xA;b20ucnVudGltZXN5cy52YWxpZGF0aW9ucy5pbnRlcm5hbC5Tb2Z0d2FyZUNvbXBvc2l0aW9uVmFs&#xA;aWRhdG9yc3EAfgADAAAAAAMAAAB0AEBjb20udmVjdG9yLmNmZy5nZW4uT3NfQ29yZUdlbjcudmFs&#xA;aWRhdGlvbi5Pc0NvcmVDb3VudGVyVmFsaWRhdG9yc3EAfgADAAAAAAMAAAB0AFNjb20udmVjdG9y&#xA;LmNmZy52YWxpZGF0aW9uLmJhc2ljcnVsZXMubXNyLmludGVybmFsLlVuaXF1ZVN5bWJvbGljTmFt&#xA;ZVZhbHVlVmFsaWRhdGlvbnNxAH4AAwAAAAADAAAAdABDY29tLnZlY3Rvci5jZmcudmFsaWRhdGlv&#xA;bi5iYXNpY3J1bGVzLm1zci5pbnRlcm5hbC5Nb2R1bGVWYXJpYW50RW51bXNxAH4AAwAAAAAHAAAA&#xA;dABIY29tLnZlY3Rvci5jZmcubW9kZWwuc2VydmljZXMuY29tLmVjdWMuaW50ZXJuYWwuRWN1Y0Jz&#xA;d0luaXRGY3RWYWxpZGF0aW9uc3EAfgADAAAAAAEAAAB0ADpjb20udmVjdG9yLmNmZy5nZW4uQ29t&#xA;bW9uQXNyX3ZTZXQudmFsaWRhdGlvbi5WU2V0VmFsaWRhdG9yc3EAfgADAAAAAAUAAAB0AFRjb20u&#xA;dmVjdG9yLmNmZy5tb2RlbC5zeXNkZXNjLmludGVybmFsLmNvbm5lY3Rpb25zLnZhbGlkYXRpb24u&#xA;Q29ubmVjdG9yVmFsaWRhdGlvblJ1bGVzcQB+AAMAAAAAKQAAAHQAN2NvbS52ZWN0b3IuY2ZnLnZh&#xA;bGlkYXRpb24uYmFzaWNydWxlcy5pbnRlcm5hbC5TaG9ydG5hbWVzcQB+AAMAAAAADAAAAHQARmNv&#xA;bS52ZWN0b3IuY2ZnLm1vZGVsLnN5c2Rlc2MudHlwZXMudmFsaWRhdGlvbi5EYXRhQ29uc3RyVmFs&#xA;aWRhdGlvblJ1bGVzcQB+AAMAAAAAAQAAAHQAWWNvbS52ZWN0b3IuY2ZnLnZhbGlkYXRpb24uYmFz&#xA;aWNydWxlcy5tc3IuaW50ZXJuYWwubXVsdGlwbGljaXR5Lk11bHRpcGxpY2l0eUNoZWNrUGFyYW1l&#xA;dGVyc3EAfgADAAAAAAEAAAB0AEljb20udmVjdG9yLmNmZy5nZW4uT3NfQ29yZUdlbjcudmFsaWRh&#xA;dGlvbi5Pc0NvcmVTdGFja1N1bW1hcnlDb3JlVmFsaWRhdG9yc3EAfgADAAAAAAMAAAB0AEZjb20u&#xA;dmVjdG9yLmNmZy5nZW4uT3NfQ29yZUdlbjcudmFsaWRhdGlvbi5Pc0NvcmVJc3JQcmlvcml0aWVz&#xA;VmFsaWRhdG9yc3EAfgADAAAAAAMAAAB0AGJjb20udmVjdG9yLmNmZy5tb2RlbC5zZXJ2aWNlcy5p&#xA;bnRlcm5hbC5ic3dpbnRiZWhhdmlvci5zeW5jaHJvbml6YXRpb24uQnN3SW50ZXJuYWxCZWhhdmlv&#xA;clZhbGlkYXRvcnNxAH4AAwAAAAAHAAAAdABJY29tLnZlY3Rvci5jZmcuZ2VuLk9zX0NvcmVHZW43&#xA;LnZhbGlkYXRpb24uT3NDb3JlU2VydmljZUZ1bmN0aW9uc1ZhbGlkYXRvcnNxAH4AAwAAAAABAAAA&#xA;dABFY29tLnZlY3Rvci5jZmcuZG9tLnJ1bnRpbWVzeXMudmFsaWRhdGlvbnMuaW50ZXJuYWwuVERT&#xA;Q2ZnTnZCbG9ja05lZWRzc3EAfgADAAAAAAgAAAB0ADdjb20udmVjdG9yLmNmZy5nZW4uUnRlLnZh&#xA;bGlkYXRpb24uVmFsaWRhdG9yQ2hhaW5CdWlsZGVyc3EAfgADAAAAABEAAAB0AEFjb20udmVjdG9y&#xA;LmNmZy5kb20ucnVudGltZXN5cy5ydGVzZXR1cC5pbnRlcm5hbC5BdXRvbWF0aWNSdGVTZXR1cHNx&#xA;AH4AAwAAAABBAAAAeA==" Name="ValidationRuleExecutionTimes"/>
+    </Settings>
+</Settings>

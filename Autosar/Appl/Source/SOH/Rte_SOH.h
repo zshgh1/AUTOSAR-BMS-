@@ -1,0 +1,167 @@
+/**********************************************************************************************************************
+ *  COPYRIGHT
+ *  -------------------------------------------------------------------------------------------------------------------
+ *
+ *                This software is copyright protected and proprietary to Vector Informatik GmbH.
+ *                Vector Informatik GmbH grants to you only those rights as set out in the license conditions.
+ *                All other rights remain with Vector Informatik GmbH.
+ *  -------------------------------------------------------------------------------------------------------------------
+ *  FILE DESCRIPTION
+ *  -------------------------------------------------------------------------------------------------------------------
+ *          File:  Rte_SOH.h
+ *        Config:  D:/AutosarProject/Autosar/BMS.dpa
+ *     SW-C Type:  SOH
+ *  Generated at:  Fri Mar 13 10:15:53 2026
+ *
+ *     Generator:  MICROSAR RTE Generator Version 4.19.0
+ *                 RTE Core Version 1.19.0
+ *       License:  CBD1800257
+ *
+ *   Description:  Application header file for SW-C <SOH> (Contract Phase)
+ *********************************************************************************************************************/
+
+/* double include prevention */
+#ifndef _RTE_SOH_H
+# define _RTE_SOH_H
+
+# ifdef RTE_APPLICATION_HEADER_FILE
+#  error Multiple application header files included.
+# endif
+# define RTE_APPLICATION_HEADER_FILE
+# ifndef RTE_PTR2ARRAYBASETYPE_PASSING
+#  define RTE_PTR2ARRAYBASETYPE_PASSING
+# endif
+
+# ifdef __cplusplus
+extern "C"
+{
+# endif /* __cplusplus */
+
+/* include files */
+
+# include "Rte_SOH_Type.h"
+# include "Rte_DataHandleType.h"
+
+
+/**********************************************************************************************************************
+ * Component Data Structures and Port Data Structures
+ *********************************************************************************************************************/
+
+struct Rte_CDS_SOH
+{
+  /* dummy entry */
+  uint8 _dummy;
+};
+
+# define RTE_START_SEC_CONST_UNSPECIFIED
+# include "MemMap.h" /* PRQA S 5087 */ /* MD_MSR_19.1 */
+
+extern CONSTP2CONST(struct Rte_CDS_SOH, RTE_CONST, RTE_CONST) Rte_Inst_SOH; /* PRQA S 0850 */ /* MD_MSR_19.8 */
+
+# define RTE_STOP_SEC_CONST_UNSPECIFIED
+# include "MemMap.h" /* PRQA S 5087 */ /* MD_MSR_19.1 */
+
+typedef P2CONST(struct Rte_CDS_SOH, TYPEDEF, RTE_CONST) Rte_Instance;
+
+
+/**********************************************************************************************************************
+ * Init Values for unqueued S/R communication (primitive types only)
+ *********************************************************************************************************************/
+
+# define Rte_InitValue_ISH_BusCurr_ISH_BusCurr (0.0F)
+# define Rte_InitValue_ISH_NvMSOHmAh_ISH_NvMSOHmAh (0U)
+# define Rte_InitValue_SOH_SOHCorFlg_SOH_SOHCorFlg (FALSE)
+# define Rte_InitValue_SOH_SOHStFac_SOH_SOHStFac (0.0F)
+# define Rte_InitValue_SOH_SOHTotlmAh_SOH_SOHTotlmAh (0U)
+
+
+# define RTE_START_SEC_CODE
+# include "MemMap.h" /* PRQA S 5087 */ /* MD_MSR_19.1 */
+
+/**********************************************************************************************************************
+ * API prototypes
+ *********************************************************************************************************************/
+FUNC(Std_ReturnType, RTE_CODE) Rte_Read_SOH_ISH_BusCurr_ISH_BusCurr(P2VAR(float32, AUTOMATIC, RTE_SOH_APPL_VAR) data); /* PRQA S 0850 */ /* MD_MSR_19.8 */
+FUNC(Std_ReturnType, RTE_CODE) Rte_Read_SOH_ISH_NvMSOHmAh_ISH_NvMSOHmAh(P2VAR(uint32, AUTOMATIC, RTE_SOH_APPL_VAR) data); /* PRQA S 0850 */ /* MD_MSR_19.8 */
+FUNC(Std_ReturnType, RTE_CODE) Rte_Write_SOH_SOH_SOHCorFlg_SOH_SOHCorFlg(boolean data); /* PRQA S 0850 */ /* MD_MSR_19.8 */
+FUNC(Std_ReturnType, RTE_CODE) Rte_Write_SOH_SOH_SOHStFac_SOH_SOHStFac(float32 data); /* PRQA S 0850 */ /* MD_MSR_19.8 */
+FUNC(Std_ReturnType, RTE_CODE) Rte_Write_SOH_SOH_SOHTotlmAh_SOH_SOHTotlmAh(uint32 data); /* PRQA S 0850 */ /* MD_MSR_19.8 */
+
+# define RTE_STOP_SEC_CODE
+# include "MemMap.h" /* PRQA S 5087 */ /* MD_MSR_19.1 */
+
+
+
+/**********************************************************************************************************************
+ * Rte_Read_<p>_<d> (explicit S/R communication with isQueued = false)
+ *********************************************************************************************************************/
+# define Rte_Read_ISH_BusCurr_ISH_BusCurr Rte_Read_SOH_ISH_BusCurr_ISH_BusCurr
+# define Rte_Read_ISH_NvMSOHmAh_ISH_NvMSOHmAh Rte_Read_SOH_ISH_NvMSOHmAh_ISH_NvMSOHmAh
+
+
+/**********************************************************************************************************************
+ * Rte_Write_<p>_<d> (explicit S/R communication with isQueued = false)
+ *********************************************************************************************************************/
+# define Rte_Write_SOH_SOHCorFlg_SOH_SOHCorFlg Rte_Write_SOH_SOH_SOHCorFlg_SOH_SOHCorFlg
+# define Rte_Write_SOH_SOHStFac_SOH_SOHStFac Rte_Write_SOH_SOH_SOHStFac_SOH_SOHStFac
+# define Rte_Write_SOH_SOHTotlmAh_SOH_SOHTotlmAh Rte_Write_SOH_SOH_SOHTotlmAh_SOH_SOHTotlmAh
+
+
+
+
+# define SOH_START_SEC_CODE
+# include "SOH_MemMap.h" /* PRQA S 5087 */ /* MD_MSR_19.1 */
+
+
+/**********************************************************************************************************************
+ *
+ * Runnable Entity Name: SOH_Init
+ *
+ *---------------------------------------------------------------------------------------------------------------------
+ *
+ * Executed once after the RTE is started
+ *
+ *********************************************************************************************************************/
+
+# define RTE_RUNNABLE_SOH_Init SOH_Init
+FUNC(void, SOH_CODE) SOH_Init(void); /* PRQA S 0850 */ /* MD_MSR_19.8 */
+
+/**********************************************************************************************************************
+ *
+ * Runnable Entity Name: SOH_Main
+ *
+ *---------------------------------------------------------------------------------------------------------------------
+ *
+ * Executed if at least one of the following trigger conditions occurred:
+ *   - triggered on TimingEvent every 10ms
+ *
+ **********************************************************************************************************************
+ *
+ * Input Interfaces:
+ * =================
+ *   Explicit S/R API:
+ *   -----------------
+ *   Std_ReturnType Rte_Read_ISH_BusCurr_ISH_BusCurr(float32 *data)
+ *   Std_ReturnType Rte_Read_ISH_NvMSOHmAh_ISH_NvMSOHmAh(uint32 *data)
+ *
+ * Output Interfaces:
+ * ==================
+ *   Explicit S/R API:
+ *   -----------------
+ *   Std_ReturnType Rte_Write_SOH_SOHCorFlg_SOH_SOHCorFlg(boolean data)
+ *   Std_ReturnType Rte_Write_SOH_SOHStFac_SOH_SOHStFac(float32 data)
+ *   Std_ReturnType Rte_Write_SOH_SOHTotlmAh_SOH_SOHTotlmAh(uint32 data)
+ *
+ *********************************************************************************************************************/
+
+# define RTE_RUNNABLE_SOH_Main SOH_Main
+FUNC(void, SOH_CODE) SOH_Main(void); /* PRQA S 0850 */ /* MD_MSR_19.8 */
+
+# define SOH_STOP_SEC_CODE
+# include "SOH_MemMap.h" /* PRQA S 5087 */ /* MD_MSR_19.1 */
+
+# ifdef __cplusplus
+} /* extern "C" */
+# endif /* __cplusplus */
+
+#endif /* _RTE_SOH_H */

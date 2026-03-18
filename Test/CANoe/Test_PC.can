@@ -1,0 +1,196 @@
+/*@!Encoding:936*/
+includes
+{
+  
+}
+
+variables
+{
+  double CELL_VOLT_INIT_VAL=3.7;
+  byte CELL_VOLT_NUM=96;
+  double CELL_TEMP_INI_VAL = 25; 
+  byte CELL_TEMP_NUM = 8; 
+  
+  byte timer1ms_idx=0;
+  message Tester_CellVolt tester_cellvolt;
+  message Tester_BatInfo_1 tester_BatInfo_1;
+  message Tester_BatInfo_2 tester_batinfo_2; 
+  message Tester_CellTempGroup_1 tester_celltempgroup_1; 
+  message Tester_CellTempGroup_2 tester_celltempgroup_2;
+  message Tester_VehInfo_1 tester_vehinfo_1; 
+  message Tester_VehInfo_2 tester_vehinfo_2; 
+  message Tester_BSW tester_bsw; 
+  message Tester_BatInfo_3 tester_batinfo_3; 
+  message Tester_BatInfo_4 tester_batinfo_4;
+  message Tester_NvM_1 tester_nvm_1; 
+  message Tester_NvM_2 tester_nvm_2; 
+    
+  
+  
+  
+  msTimer timer_1ms;
+  msTimer timer_10ms;
+}
+on preStart
+{
+  
+  byte i=0;
+  for(i=0;i<CELL_VOLT_NUM;i++)
+  {
+    @Test_PC::CellVolt[i]=CELL_VOLT_INIT_VAL;
+  }
+  i=0;
+  for(i=0;i<CELL_TEMP_NUM;i++)
+  {
+    @Test_PC::CellTemp[i]=CELL_TEMP_INI_VAL;
+  }
+  
+}
+on start
+{
+  setTimerCyclic(timer_1ms,1);
+  setTimerCyclic(timer_10ms,10);
+}
+on timer timer_10ms
+{
+  Test_PC_SendBatInfo_1();
+  Test_PC_Send_BatInfo_2(); 
+  Test_PC_Send_CellTempGroup(); 
+  Test_PC_Send_BSW();
+  Test_PC_Send_VehInfo_1();
+  Test_PC_Send_VehInfo_2();
+  Test_PC_Send_BatInfo_3(); 
+  Test_PC_Send_BatInfo_4(); 
+  Test_PC_Send_NvM_1(); 
+  Test_PC_Send_NvM_2(); 
+  
+}
+
+on timer timer_1ms
+{
+  tester_cellvolt.BSU_CellVolt_Num=timer1ms_idx;
+  tester_cellvolt.BSU_CellVolt_1=@Test_PC::CellVolt[timer1ms_idx*3]*1000;
+  tester_cellvolt.BSU_CellVolt_2=@Test_PC::CellVolt[timer1ms_idx*3+1]*1000;
+  tester_cellvolt.BSU_CellVolt_3=@Test_PC::CellVolt[timer1ms_idx*3+2]*1000;
+  output(tester_cellvolt);
+  timer1ms_idx++;
+  if(timer1ms_idx>=(CELL_VOLT_NUM/3))
+  {
+    timer1ms_idx=0;
+  }
+}
+void Test_PC_SendBatInfo_1()
+{
+  double tmp=0;
+  byte i=0;
+  if(@Test_PC::BatVoltLinkCellVoltSwt)
+  {
+    tmp=0;
+    for(i=0;i<CELL_VOLT_NUM;i++)
+    {
+      tmp+=@Test_PC::CellVolt[i];
+    }
+    @Test_PC::BatVolt=tmp;
+  }
+  tester_BatInfo_1.PakVolt=@Test_PC::BatVolt*10;
+  tester_BatInfo_1.BusCurr=@Test_PC::BusCurr*10;
+  tester_BatInfo_1.BusVolt=@Test_PC::BusVolt*10;
+  tester_BatInfo_1.InsulnResist=65535;
+  output(tester_BatInfo_1); 
+}
+void Test_PC_Send_BatInfo_2() 
+{   
+  tester_batinfo_2.CrosVolt = @Test_PC::CrosVolt; 
+  tester_batinfo_2.PCBNegTemp = @Test_PC::PCBNegTemp; 
+  tester_batinfo_2.PCBPosTemp = @Test_PC::PCBPosTemp; 
+  tester_batinfo_2.InWtTemp = @Test_PC::InWtTemp*10; 
+  tester_batinfo_2.OutWtTemp = @Test_PC::OutWtTemp*10; 
+  output(tester_batinfo_2); 
+}
+void Test_PC_Send_CellTempGroup()
+{
+  tester_celltempgroup_1.BSU_CellTemp_1=@Test_PC::CellTemp[0]*10;
+  tester_celltempgroup_1.BSU_CellTemp_2=@Test_PC::CellTemp[1]*10;
+  tester_celltempgroup_1.BSU_CellTemp_3=@Test_PC::CellTemp[2]*10;
+  tester_celltempgroup_1.BSU_CellTemp_4=@Test_PC::CellTemp[3]*10;
+  
+  tester_celltempgroup_2.BSU_CellTemp_5=@Test_PC::CellTemp[0]*10;
+  tester_celltempgroup_2.BSU_CellTemp_6=@Test_PC::CellTemp[1]*10;
+  tester_celltempgroup_2.BSU_CellTemp_7=@Test_PC::CellTemp[2]*10;
+  tester_celltempgroup_2.BSU_CellTemp_8=@Test_PC::CellTemp[3]*10;
+  output(tester_celltempgroup_1); 
+  output(tester_celltempgroup_2); 
+}
+void Test_PC_Send_BSW() 
+{   
+  // 当钥匙打开的时候，点火电压等于小电池电压，否则点火电压等于0 
+  if(sysvar::Test_PC::Key::ON == @Test_PC::Key) 
+  { 
+    @Test_PC::IgnVolt = @Test_PC::Bat12VPwrVolt; 
+  } 
+  else 
+  { 
+    @Test_PC::IgnVolt = 0; 
+  } 
+  tester_bsw.Batt12VVolt = @Test_PC::Bat12VPwrVolt*10;   
+  tester_bsw.IgnVolt = @Test_PC::IgnVolt*10; 
+  tester_bsw.BMSIniRdyFlg = @Test_PC::BMSIniRdyFlg; 
+  tester_bsw.HVOffTmSum = @Test_PC::HVOffTmSum/10; 
+  tester_bsw.WtchDogRst = @Test_PC::WtchDogRst; 
+  output(tester_bsw); 
+} 
+void Test_PC_Send_VehInfo_1() 
+{    
+  tester_vehinfo_1.VehSpd = @Test_PC::VehSpd; 
+  tester_vehinfo_1.PDUVolt = @Test_PC::PDUVolt; 
+   
+  tester_vehinfo_1.BatPwrEnCmd =  @Test_PC::BatPwrEnCmd; 
+  tester_vehinfo_1.CldCtrtCrnk = @Test_PC::CldCtrtCrnk; 
+  tester_vehinfo_1.PmpPWMDC = @Test_PC::PmpPWMDC; 
+  tester_vehinfo_1.AirCmprActSpd = @Test_PC::AirCmprActSpd; 
+  tester_vehinfo_1.OutCarTemp = @Test_PC::OutCarTemp; 
+  tester_vehinfo_1.FanActLvl = @Test_PC::FanActLvl; 
+  tester_vehinfo_1.HVLdShutFlg = 0; //暂时赋值为0 
+  tester_vehinfo_1.RollCnt = 0; //暂时赋值为0 
+  tester_vehinfo_1.ChkSum = 0; //暂时赋值为0 
+ 
+  output(tester_vehinfo_1); 
+} 
+void  Test_PC_Send_VehInfo_2()
+{
+  tester_vehinfo_2.CrshFlg = @Test_PC::CrshFlg; 
+  tester_vehinfo_2.HVILSt = @Test_PC::HVILSt; 
+ 
+  output(tester_vehinfo_2);
+}
+void  Test_PC_Send_BatInfo_3()
+{
+  tester_batinfo_3.NegRlyCurr = @Test_PC::NegRlyCurr; 
+  tester_batinfo_3.PosRlyCurr = @Test_PC::PosRlyCurr; 
+  tester_batinfo_3.CurrHallBig = @Test_PC::CurrHallBig; 
+  tester_batinfo_3.CurrHallSmll = @Test_PC::CurrHallSmll; 
+  output(tester_batinfo_3); 
+} 
+void  Test_PC_Send_BatInfo_4()
+{
+  tester_batinfo_4.PackVoltMeasErrFlg = @Test_PC::PackVoltMeasErrFlg; 
+  tester_batinfo_4.CellVoltMeasErrFlg = @Test_PC::CellVoltMeasErrFlg; 
+  tester_batinfo_4.TempSensAllErrFlg = @Test_PC::TempSensAllErrFlg; 
+  tester_batinfo_4.TempSensErrFlg = @Test_PC::TempSensErrFlg; 
+  tester_batinfo_4.Rly12VPwrVolt = @Test_PC::Rly12VPwrVolt*10; 
+  tester_batinfo_4.HallPwrVolt = @Test_PC::HallPwrVolt*1000; 
+  output(tester_batinfo_4); 
+}
+void Test_PC_Send_NvM_1()
+{
+ tester_nvm_1.NvMCorSOCFlg = @Test_PC::NvMCorSOCFlg; 
+  tester_nvm_1.NvMCANSOC = @Test_PC::NvMCANSOC*100; 
+  tester_nvm_1.NvMInsdSOC = @Test_PC::NvMInsdSOC*100; 
+  output(tester_nvm_1); 
+} 
+void Test_PC_Send_NvM_2()
+{
+  tester_nvm_2.EEPErrFlg = @Test_PC::EEPErrFlg; 
+  tester_nvm_2.NvMSOHmAh = @Test_PC::NvMSOHmAh; 
+  output(tester_nvm_2);
+}

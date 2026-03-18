@@ -1,0 +1,631 @@
+VERSION "ALong V1.0"
+
+
+NS_ : 
+	NS_DESC_
+	CM_
+	BA_DEF_
+	BA_
+	VAL_
+	CAT_DEF_
+	CAT_
+	FILTER
+	BA_DEF_DEF_
+	EV_DATA_
+	ENVVAR_DATA_
+	SGTYPE_
+	SGTYPE_VAL_
+	BA_DEF_SGTYPE_
+	BA_SGTYPE_
+	SIG_TYPE_REF_
+	VAL_TABLE_
+	SIG_GROUP_
+	SIG_VALTYPE_
+	SIGTYPE_VALTYPE_
+	BO_TX_BU_
+	BA_DEF_REL_
+	BA_REL_
+	BA_DEF_DEF_REL_
+	BU_SG_REL_
+	BU_EV_REL_
+	BU_BO_REL_
+	SG_MUL_VAL_
+
+BS_:
+
+BU_: BMS Test_PC
+
+
+BO_ 768 BMS_1: 8 BMS
+ SG_ BMSIniRdyFlg : 1|2@0+ (1,0) [0|2] ""  Test_PC
+ SG_ HVSt : 5|4@0+ (1,0) [0|9] ""  Test_PC
+ SG_ PreChrgRlySt : 6|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PosRlySt : 7|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ NegRlySt : 8|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ HVOffReq : 10|2@0+ (1,0) [0|2] ""  Test_PC
+ SG_ SOCOvrFlg : 11|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CellBalSwt : 12|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ BMSFltlvl : 15|3@0+ (1,0) [0|5] ""  Test_PC
+ SG_ BatVolt : 23|16@0+ (0.1,0) [0|6553.5] "V"  Test_PC
+ SG_ BatCurr : 39|16@0- (0.1,0) [-3276.8|3276.7] "A"  Test_PC
+ SG_ SOHCorFlg : 52|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ChrgRlySt : 53|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ RollCnt : 51|4@0+ (1,0) [0|15] ""  Test_PC
+ SG_ ChkSum : 63|8@0+ (1,0) [0|255] ""  Test_PC
+
+BO_ 769 BMS_2: 8 BMS
+ SG_ BMSSOC : 7|16@0+ (0.01,0) [0|655.35] "%"  Test_PC
+ SG_ SOHStFac : 23|16@0+ (0.01,0) [0|655.35] "%"  Test_PC
+ SG_ SOHTotlmAh : 39|32@0+ (1,0) [0|4294967295] "mAh"  Test_PC
+
+BO_ 770 BMS_3: 8 BMS
+ SG_ DchrgPwrMax : 7|16@0+ (0.01,0) [0|655.35] "kw"  Test_PC
+ SG_ ChrgPwrMax : 23|16@0+ (0.01,0) [0|655.35] "kw"  Test_PC
+ SG_ ActPwr : 39|16@0- (0.01,0) [-3276.8|3276.7] "kw"  Test_PC
+ SG_ DchrgPwrLimflg : 52|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ChrgPwrLimflg : 53|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ RollCnt : 51|4@0+ (1,0) [0|15] ""  Test_PC
+ SG_ ChkSum : 63|8@0+ (1,0) [0|255] ""  Test_PC
+
+BO_ 771 BMS_4: 8 BMS
+ SG_ PmpSt : 3|4@0+ (1,0) [0|10] ""  Test_PC
+ SG_ TempBalReq : 4|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CoolCyclValReq : 5|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ TempCtrlReq : 7|2@0+ (1,0) [0|2] ""  Test_PC
+ SG_ FANLvlReq : 9|2@0+ (1,0) [0|3] ""  Test_PC
+ SG_ PmpPWMReq : 23|8@0+ (1,0) [0|255] "%"  Test_PC
+ SG_ AirCmprSpdReq : 31|8@0+ (100,0) [0|25500] "rpm"  Test_PC
+ SG_ InWtTempTgt : 39|8@0- (1,0) [-128|127] "deg"  Test_PC
+ SG_ PTCPwrReq : 47|8@0+ (0.1,0) [0|25.5] "kw"  Test_PC
+ SG_ RollCnt : 51|4@0+ (1,0) [0|15] ""  Test_PC
+ SG_ ChkSum : 63|8@0+ (1,0) [0|255] ""  Test_PC
+
+BO_ 772 BMS_5: 8 BMS
+ SG_ ACChrgVoltReq : 7|16@0+ (0.1,0) [0|6553.5] "V"  Test_PC
+ SG_ ACChrgCurrReq : 23|16@0- (0.1,0) [-3276.8|3276.7] "A"  Test_PC
+ SG_ ACChrgEnReq : 32|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ACChrgSt : 35|3@0+ (1,0) [0|3] ""  Test_PC
+ SG_ ACChrgStopRson : 39|4@0+ (1,0) [0|3] ""  Test_PC
+
+BO_ 773 BMS_6: 8 BMS
+ SG_ CellVoltMax : 7|16@0+ (0.001,0) [0|65.535] "V"  Test_PC
+ SG_ CellVoltMin : 23|16@0+ (0.001,0) [0|65.535] "V"  Test_PC
+ SG_ CellVoltAvg : 39|16@0+ (0.001,0) [0|65.535] "V"  Test_PC
+
+BO_ 774 BMS_7: 8 BMS
+ SG_ CellTempMax : 7|8@0+ (1,-40) [-40|215] "deg"  Test_PC
+ SG_ CellTempMin : 15|8@0+ (1,-40) [-40|215] "deg"  Test_PC
+ SG_ CellTempAvg : 23|8@0+ (1,-40) [-40|215] "deg"  Test_PC
+
+BO_ 775 BMS_8: 8 BMS
+ SG_ BatCellNum : 7|12@0+ (1,0) [0|4095] ""  Test_PC
+ SG_ TempCellNum : 11|12@0+ (1,0) [0|4095] ""  Test_PC
+
+BO_ 778 BMS_Fault: 8 BMS
+ SG_ PakVoltHigh : 0|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PakVoltTooHigh : 1|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PakVoltLow : 2|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PakVoltTooLow : 3|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CellVoltHigh : 4|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CellVoltTooHigh : 5|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CellVoltLow : 6|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CellVoltTooLow : 7|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CellVoltDiffHigh : 8|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CellVoltDiffTooHigh : 9|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ DchrgCurrHigh : 10|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ChrgCurrHigh : 11|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ TempHigh : 12|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ TempTooHigh : 13|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ TempDiffHigh : 14|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ TempDiffTooHigh : 15|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ InWtTempFlt : 16|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ SOCLow : 17|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ SOCTooLow : 18|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ SOCHigh : 19|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ SOCTooHigh : 20|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ChrgOverPwr : 21|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ DchrgOverPwr : 22|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ _12VVoltHigh : 23|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ _12VVoltLow : 24|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ _12VVoltTooLow : 25|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ IgnVoltFlt : 26|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ IgnLineBrek : 27|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ RlyPwrFlt : 28|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ MSDFlt : 29|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ TempSensFlt : 30|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ TempSensAllFail : 31|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ HVILFlt : 32|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PosRlyWeld : 33|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ NegRlyWeld : 34|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CellVoltMeasFlt : 35|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PackVoltMeasFlt : 36|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ VoltMeasInacc : 37|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PosRlyCantCls : 38|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ NegRlyCantCls : 39|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PreChrgCantCls : 40|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CurrMeasInacc : 41|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CurrSensFlt : 42|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ InsulnFltLvl1 : 43|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ InsulnFltLvl2 : 44|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ InsulnFltLvl3 : 45|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PreChrgFltLvl1 : 46|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PreChrgFltLvl2 : 47|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PreChrgFltLvl3 : 48|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ShrtCktFlt : 49|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CrshFlt : 50|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CANCntFlt : 51|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CANChkSumFlt : 52|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ CANTmOutFlt : 53|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ WtchDogFlt : 54|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ EEPFlt : 55|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ICUBattFlt : 56|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ICUSOCLow : 57|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ICUInsulnFlt : 58|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ICUMSDBrekFlt : 59|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ICUHVILFlt : 60|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ ICUTempOverFlt : 61|1@0+ (1,0) [0|1] ""  Test_PC
+
+BO_ 784 BMS_Debug_1: 8 BMS
+ SG_ DchrgLimPwrlvl : 2|3@0+ (1,0) [0|4] ""  Test_PC
+ SG_ ChrgLimPwrlvl : 5|3@0+ (1,0) [0|4] ""  Test_PC
+ SG_ PosRlyDiagFlag : 7|2@0+ (1,0) [0|2] ""  Test_PC
+ SG_ NegRlyDiagFlag : 9|2@0+ (1,0) [0|2] ""  Test_PC
+ SG_ PreChrgRlyDiagFlag : 11|2@0+ (1,0) [0|2] ""  Test_PC
+ SG_ SAFT_FltLvl : 14|3@0+ (1,0) [0|5] ""  Test_PC
+ SG_ PosRlyReq : 15|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ NegRlyReq : 16|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PreChrgRlyReq : 17|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ PreChrgFltLvl : 19|2@0+ (1,0) [0|3] ""  Test_PC
+ SG_ InWtTempDiff : 20|1@0+ (1,0) [0|1] ""  Test_PC
+ SG_ InrSOC : 31|16@0+ (0.01,0) [0|655.35] "%"  Test_PC
+ SG_ SOC_CorFlg : 47|8@0+ (1,0) [0|100] "%"  Test_PC
+
+BO_ 785 BMS_Debug_2: 8 BMS
+ SG_ CellBalReq_1_32 : 7|32@0+ (1,0) [0|4294967295] ""  Test_PC
+ SG_ CellBalReq_33_64 : 39|32@0+ (1,0) [0|4294967295] ""  Test_PC
+
+BO_ 786 BMS_Debug_3: 8 BMS
+ SG_ CellBalReq_65_96 : 7|32@0+ (1,0) [0|4294967295] ""  Test_PC
+
+BO_ 1024 Tester_CellVolt: 8 Test_PC
+ SG_ BSU_CellVolt_Num : 7|8@0+ (1,0) [0|0] ""  BMS
+ SG_ BSU_CellVolt_1 : 15|16@0+ (0.001,0) [0|0] "V"  BMS
+ SG_ BSU_CellVolt_2 : 31|16@0+ (0.001,0) [0|0] "V"  BMS
+ SG_ BSU_CellVolt_3 : 47|16@0+ (0.001,0) [0|0] "V"  BMS
+ SG_ BSU_CellVolt_Rsvr : 63|8@0+ (1,0) [0|0] ""  BMS
+
+BO_ 1040 Tester_CellTempGroup_1: 8 Test_PC
+ SG_ BSU_CellTemp_1 : 7|16@0- (0.1,0) [0|0] "deg"  BMS
+ SG_ BSU_CellTemp_2 : 23|16@0- (0.1,0) [0|0] "deg"  BMS
+ SG_ BSU_CellTemp_3 : 39|16@0- (0.1,0) [0|0] "deg"  BMS
+ SG_ BSU_CellTemp_4 : 55|16@0- (0.1,0) [0|0] "deg"  BMS
+
+BO_ 1041 Tester_CellTempGroup_2: 8 Test_PC
+ SG_ BSU_CellTemp_5 : 7|16@0- (0.1,0) [0|0] "deg"  BMS
+ SG_ BSU_CellTemp_6 : 23|16@0- (0.1,0) [0|0] "deg"  BMS
+ SG_ BSU_CellTemp_7 : 39|16@0- (0.1,0) [0|0] "deg"  BMS
+ SG_ BSU_CellTemp_8 : 55|16@0- (0.1,0) [0|0] "deg"  BMS
+
+BO_ 1042 Tester_BatBal_1: 8 Test_PC
+ SG_ CellBalSwtSt_1_32 : 7|32@0+ (1,0) [0|4294967295] ""  BMS
+ SG_ CellBalSwtSt_33_64 : 39|32@0+ (1,0) [0|4294967295] ""  BMS
+
+BO_ 1043 Tester_BatBal_2: 8 Test_PC
+ SG_ CellBalSwtSt_65_96 : 7|32@0+ (1,0) [0|4294967295] ""  BMS
+
+BO_ 1044 Tester_BatInfo_1: 8 Test_PC
+ SG_ PakVolt : 7|16@0+ (0.1,0) [0|6553.5] "V"  BMS
+ SG_ BusVolt : 23|16@0+ (0.1,0) [0|6553.5] "V"  BMS
+ SG_ BusCurr : 39|16@0- (0.1,0) [-3276.8|3276.7] "A"  BMS
+ SG_ InsulnResist : 55|16@0+ (1,0) [0|65535] "kOhm"  BMS
+
+BO_ 1045 Tester_BatInfo_2: 8 Test_PC
+ SG_ InWtTemp : 7|16@0- (0.1,0) [-3276.8|3276.7] "deg"  BMS
+ SG_ OutWtTemp : 23|16@0- (0.1,0) [-3276.8|3276.7] "deg"  BMS
+ SG_ PCBPosTemp : 39|8@0- (1,0) [-128|127] "deg"  BMS
+ SG_ PCBNegTemp : 47|8@0- (1,0) [-128|127] "deg"  BMS
+ SG_ CrosVolt : 55|16@0+ (0.1,0) [0|6553.5] "V"  BMS
+
+BO_ 1046 Tester_BatInfo_3: 8 Test_PC
+ SG_ CurrHallSmll : 7|16@0- (0.1,0) [-3276.8|3276.7] "A"  BMS
+ SG_ CurrHallBig : 23|16@0- (0.1,0) [-3276.8|3276.7] "A"  BMS
+ SG_ PosRlyCurr : 39|16@0+ (1,0) [0|65535] "mA"  BMS
+ SG_ NegRlyCurr : 55|16@0+ (1,0) [0|65535] "mA"  BMS
+
+BO_ 1047 Tester_BatInfo_4: 8 Test_PC
+ SG_ HallPwrVolt : 7|16@0+ (1,0) [0|65535] "mV"  BMS
+ SG_ Rly12VPwrVolt : 23|16@0+ (0.1,0) [0|6553.5] "V"  BMS
+ SG_ TempSensErrFlg : 32|1@0+ (1,0) [0|1] ""  BMS
+ SG_ TempSensAllErrFlg : 33|1@0+ (1,0) [0|1] ""  BMS
+ SG_ CellVoltMeasErrFlg : 34|1@0+ (1,0) [0|1] "" Vector__XXX
+ SG_ PackVoltMeasErrFlg : 35|1@0+ (1,0) [0|1] "" Vector__XXX
+
+BO_ 1048 Tester_VehInfo_1: 8 Test_PC
+ SG_ BatPwrEnCmd : 9|2@0+ (1,0) [0|3] ""  BMS
+ SG_ CldCtrtCrnk : 11|2@0+ (1,0) [0|3] ""  BMS
+ SG_ PDUVolt : 7|12@0+ (0.2,0) [0|819] "V"  BMS
+ SG_ VehSpd : 23|8@0+ (1,0) [0|254] "km/h"  BMS
+ SG_ PmpPWMDC : 31|8@0+ (1,0) [0|100] "%"  BMS
+ SG_ AirCmprActSpd : 39|8@0+ (100,0) [0|25500] "rpm"  BMS
+ SG_ OutCarTemp : 47|8@0- (1,0) [-128|127] ""  BMS
+ SG_ FanActLvl : 53|2@0+ (1,0) [0|3] ""  BMS
+ SG_ HVLdShutFlg : 55|2@0+ (1,0) [0|3] ""  BMS
+ SG_ RollCnt : 51|4@0+ (1,0) [0|15] ""  BMS
+ SG_ ChkSum : 63|8@0+ (1,0) [0|255] ""  BMS
+
+BO_ 1049 Tester_VehInfo_2: 8 Test_PC
+ SG_ HVILSt : 0|1@0+ (1,0) [0|1] ""  BMS
+ SG_ CrshFlg : 1|1@0+ (1,0) [0|1] ""  BMS
+
+BO_ 1050 Tester_NvM_1: 8 Test_PC
+ SG_ NvMInsdSOC : 7|16@0+ (0.01,0) [0|655.35] "%"  BMS
+ SG_ NvMCANSOC : 23|16@0+ (0.01,0) [0|655.35] "%"  BMS
+ SG_ NvMCorSOCFlg : 39|8@0+ (1,0) [0|655.35] "%"  BMS
+
+BO_ 1051 Tester_NvM_2: 8 Test_PC
+ SG_ NvMSOHmAh : 7|32@0+ (1,0) [0|4294967295] "mAh"  BMS
+ SG_ EEPErrFlg : 32|1@0+ (1,0) [0|655.35] ""  BMS
+
+BO_ 1052 Tester_BSW: 8 Test_PC
+ SG_ Batt12VVolt : 7|8@0+ (0.1,0) [0|25.5] "V"  BMS
+ SG_ IgnVolt : 15|8@0+ (0.1,0) [0|25.5] "V"  BMS
+ SG_ HVOffTmSum : 23|16@0+ (10,0) [0|655350] "s"  BMS
+ SG_ WtchDogRst : 32|1@0+ (1,0) [0|1] ""  BMS
+ SG_ BMSIniRdyFlg : 34|2@0+ (1,0) [0|2] ""  BMS
+
+BO_ 1104 Tester_Cal_1: 8 Test_PC
+ SG_ SOHTotlAhClbVal : 7|32@0+ (1,0) [0|4294967295] ""  BMS
+ SG_ SOHTotlAhClbSwt : 32|1@0+ (1,0) [0|1] ""  BMS
+
+
+
+CM_ SG_ 768 ChrgRlySt "Charge relay status";
+CM_ SG_ 768 RollCnt "Rolling Counter";
+CM_ SG_ 768 ChkSum "Check Sum";
+CM_ SG_ 770 RollCnt "Rolling Counter";
+CM_ SG_ 770 ChkSum "Check Sum";
+CM_ SG_ 771 FANLvlReq "If the fan has no speed settings, then 0 is off and 1 is on.";
+CM_ SG_ 771 RollCnt "Rolling Counter";
+CM_ SG_ 771 ChkSum "Check Sum";
+CM_ SG_ 1024 BSU_CellVolt_Rsvr "Reserved";
+CM_ SG_ 1048 FanActLvl "Fan level (0/1/2/3). If the fan has no speed settings, then 0 is off and 1 is on";
+CM_ SG_ 1048 RollCnt "Rolling Counter";
+CM_ SG_ 1048 ChkSum "Check Sum";
+BA_DEF_ EV_  "GenEnvIsGeneratedDsp" ENUM  "No","Yes";
+BA_DEF_ EV_  "GenEnvAutoGenCtrl" ENUM  "No","Yes";
+BA_DEF_ EV_  "GenEnvMsgOffset" INT 0 2147483647;
+BA_DEF_ EV_  "GenEnvMsgName" STRING ;
+BA_DEF_ EV_  "GenEnvIsGeneratedSnd" ENUM  "No","Yes";
+BA_DEF_ SG_  "GenSigStartValue" FLOAT 0 1215752192;
+BA_DEF_ SG_  "GenSigTimeoutValue" FLOAT 0 1215752192;
+BA_DEF_ SG_  "GenSigInactiveValue" FLOAT 0 1215752192;
+BA_DEF_ SG_  "GenSigMinValue" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigMaxValue" INT 0 2147483647;
+BA_DEF_ SG_  "GenSigSendType" ENUM  "Cyclic","NoSigSendType";
+BA_DEF_ SG_  "GenSigEnvVarType" ENUM  "int","float","undef";
+BA_DEF_ BO_  "GenMsgDelayTime" INT 0 0;
+BA_DEF_ BO_  "GenMsgNrOfRepetition" INT 0 0;
+BA_DEF_ BO_  "GenMsgCycleTimeFast" INT 0 0;
+BA_DEF_ BO_  "NmMessage" ENUM  "No","Yes";
+BA_DEF_ BO_  "GenMsgCycleTime" INT 0 65535;
+BA_DEF_ BO_  "VFrameFormat" ENUM  "StandardCAN","ExtendedCAN","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","reserved","StandardCAN_FD","ExtendedCAN_FD";
+BA_DEF_ BO_  "GenMsgSendType" ENUM  "Cyclic","NoSigSendType";
+BA_DEF_ BU_  "NmStationAddress" HEX 0 127;
+BA_DEF_ BU_  "CANoeStartDelay" INT 0 0;
+BA_DEF_ BU_  "CANoeDrift" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMin" INT 0 0;
+BA_DEF_ BU_  "CANoeJitterMax" INT 0 0;
+BA_DEF_ BU_  "ECU" STRING ;
+BA_DEF_ BU_  "NodeLayerModules" STRING ;
+BA_DEF_  "BusType" STRING ;
+BA_DEF_  "GenEnvVarPrefix" STRING ;
+BA_DEF_  "GenEnvVarEndingSnd" STRING ;
+BA_DEF_  "GenEnvVarEndingDsp" STRING ;
+BA_DEF_  "DBName" STRING ;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v3_0" INT 0 0;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v2_3" INT 0 0;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v3_1" INT 0 0;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v2_2" INT 0 0;
+BA_DEF_ BO_  "_Cdb_Sc_CTm_FAW_v2_1" INT 0 0;
+BA_DEF_DEF_  "GenEnvIsGeneratedDsp" "No";
+BA_DEF_DEF_  "GenEnvAutoGenCtrl" "No";
+BA_DEF_DEF_  "GenEnvMsgOffset" 0;
+BA_DEF_DEF_  "GenEnvMsgName" "";
+BA_DEF_DEF_  "GenEnvIsGeneratedSnd" "No";
+BA_DEF_DEF_  "GenSigStartValue" 0;
+BA_DEF_DEF_  "GenSigTimeoutValue" 0;
+BA_DEF_DEF_  "GenSigInactiveValue" 0;
+BA_DEF_DEF_  "GenSigMinValue" 0;
+BA_DEF_DEF_  "GenSigMaxValue" 0;
+BA_DEF_DEF_  "GenSigSendType" "Cyclic";
+BA_DEF_DEF_  "GenSigEnvVarType" "undef";
+BA_DEF_DEF_  "GenMsgDelayTime" 0;
+BA_DEF_DEF_  "GenMsgNrOfRepetition" 0;
+BA_DEF_DEF_  "GenMsgCycleTimeFast" 0;
+BA_DEF_DEF_  "NmMessage" "No";
+BA_DEF_DEF_  "GenMsgCycleTime" 0;
+BA_DEF_DEF_  "VFrameFormat" "StandardCAN";
+BA_DEF_DEF_  "GenMsgSendType" "Cyclic";
+BA_DEF_DEF_  "NmStationAddress" 0;
+BA_DEF_DEF_  "CANoeStartDelay" 0;
+BA_DEF_DEF_  "CANoeDrift" 0;
+BA_DEF_DEF_  "CANoeJitterMin" 0;
+BA_DEF_DEF_  "CANoeJitterMax" 0;
+BA_DEF_DEF_  "ECU" "";
+BA_DEF_DEF_  "NodeLayerModules" "";
+BA_DEF_DEF_  "BusType" "CAN";
+BA_DEF_DEF_  "GenEnvVarPrefix" "PE";
+BA_DEF_DEF_  "GenEnvVarEndingSnd" "_Ps";
+BA_DEF_DEF_  "GenEnvVarEndingDsp" "_Pd";
+BA_DEF_DEF_  "DBName" "";
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v3_0" 0;
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v2_3" 0;
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v3_1" 0;
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v2_2" 0;
+BA_DEF_DEF_  "_Cdb_Sc_CTm_FAW_v2_1" 0;
+BA_ "DBName" "CanMatrix";
+BA_ "GenMsgCycleTime" BO_ 768 10;
+BA_ "GenMsgCycleTime" BO_ 769 10;
+BA_ "GenMsgCycleTime" BO_ 770 10;
+BA_ "GenMsgCycleTime" BO_ 771 10;
+BA_ "GenMsgCycleTime" BO_ 772 10;
+BA_ "GenMsgCycleTime" BO_ 773 100;
+BA_ "GenMsgCycleTime" BO_ 774 100;
+BA_ "GenMsgCycleTime" BO_ 775 1000;
+BA_ "GenMsgCycleTime" BO_ 778 100;
+BA_ "GenMsgCycleTime" BO_ 784 10;
+BA_ "GenMsgCycleTime" BO_ 785 100;
+BA_ "GenMsgCycleTime" BO_ 786 100;
+BA_ "GenMsgCycleTime" BO_ 1024 1;
+BA_ "GenMsgCycleTime" BO_ 1040 10;
+BA_ "GenMsgCycleTime" BO_ 1041 10;
+BA_ "GenMsgCycleTime" BO_ 1042 100;
+BA_ "GenMsgCycleTime" BO_ 1043 100;
+BA_ "GenMsgCycleTime" BO_ 1044 10;
+BA_ "GenMsgCycleTime" BO_ 1045 10;
+BA_ "GenMsgCycleTime" BO_ 1046 10;
+BA_ "GenMsgCycleTime" BO_ 1047 10;
+BA_ "GenMsgCycleTime" BO_ 1048 10;
+BA_ "GenMsgCycleTime" BO_ 1049 10;
+BA_ "GenMsgCycleTime" BO_ 1050 10;
+BA_ "GenMsgCycleTime" BO_ 1051 10;
+BA_ "GenMsgCycleTime" BO_ 1052 10;
+BA_ "GenMsgSendType" BO_ 1104 1;
+BA_ "GenSigMaxValue" SG_ 768 BMSIniRdyFlg 3;
+BA_ "GenSigMaxValue" SG_ 768 HVSt 15;
+BA_ "GenSigMaxValue" SG_ 768 PreChrgRlySt 1;
+BA_ "GenSigMaxValue" SG_ 768 PosRlySt 1;
+BA_ "GenSigMaxValue" SG_ 768 NegRlySt 1;
+BA_ "GenSigMaxValue" SG_ 768 HVOffReq 3;
+BA_ "GenSigMaxValue" SG_ 768 SOCOvrFlg 1;
+BA_ "GenSigMaxValue" SG_ 768 CellBalSwt 1;
+BA_ "GenSigMaxValue" SG_ 768 BMSFltlvl 7;
+BA_ "GenSigMaxValue" SG_ 768 SOHCorFlg 1;
+BA_ "GenSigMaxValue" SG_ 768 ChrgRlySt 1;
+BA_ "GenSigMaxValue" SG_ 768 RollCnt 15;
+BA_ "GenSigMaxValue" SG_ 768 ChkSum 255;
+BA_ "GenSigMaxValue" SG_ 769 SOHTotlmAh -1;
+BA_ "GenSigMaxValue" SG_ 770 DchrgPwrLimflg 1;
+BA_ "GenSigMaxValue" SG_ 770 ChrgPwrLimflg 1;
+BA_ "GenSigMaxValue" SG_ 770 RollCnt 15;
+BA_ "GenSigMaxValue" SG_ 770 ChkSum 255;
+BA_ "GenSigMaxValue" SG_ 771 PmpSt 15;
+BA_ "GenSigMaxValue" SG_ 771 TempBalReq 1;
+BA_ "GenSigMaxValue" SG_ 771 CoolCyclValReq 1;
+BA_ "GenSigMaxValue" SG_ 771 TempCtrlReq 3;
+BA_ "GenSigMaxValue" SG_ 771 FANLvlReq 3;
+BA_ "GenSigMaxValue" SG_ 771 PmpPWMReq 255;
+BA_ "GenSigMaxValue" SG_ 771 AirCmprSpdReq 255;
+BA_ "GenSigMaxValue" SG_ 771 InWtTempTgt 255;
+BA_ "GenSigMaxValue" SG_ 771 PTCPwrReq 255;
+BA_ "GenSigMaxValue" SG_ 771 RollCnt 15;
+BA_ "GenSigMaxValue" SG_ 771 ChkSum 255;
+BA_ "GenSigMaxValue" SG_ 772 ACChrgEnReq 1;
+BA_ "GenSigMaxValue" SG_ 772 ACChrgSt 3;
+BA_ "GenSigMaxValue" SG_ 772 ACChrgStopRson 3;
+BA_ "GenSigMaxValue" SG_ 774 CellTempMax 255;
+BA_ "GenSigMaxValue" SG_ 774 CellTempMin 255;
+BA_ "GenSigMaxValue" SG_ 774 CellTempAvg 255;
+BA_ "GenSigMaxValue" SG_ 775 BatCellNum 4095;
+BA_ "GenSigMaxValue" SG_ 775 TempCellNum 4095;
+BA_ "GenSigMaxValue" SG_ 778 PakVoltHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 PakVoltTooHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 PakVoltLow 1;
+BA_ "GenSigMaxValue" SG_ 778 PakVoltTooLow 1;
+BA_ "GenSigMaxValue" SG_ 778 CellVoltHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 CellVoltTooHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 CellVoltLow 1;
+BA_ "GenSigMaxValue" SG_ 778 CellVoltTooLow 1;
+BA_ "GenSigMaxValue" SG_ 778 CellVoltDiffHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 CellVoltDiffTooHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 DchrgCurrHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 ChrgCurrHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 TempHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 TempTooHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 TempDiffHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 TempDiffTooHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 InWtTempFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 SOCLow 1;
+BA_ "GenSigMaxValue" SG_ 778 SOCTooLow 1;
+BA_ "GenSigMaxValue" SG_ 778 SOCHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 SOCTooHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 ChrgOverPwr 1;
+BA_ "GenSigMaxValue" SG_ 778 DchrgOverPwr 1;
+BA_ "GenSigMaxValue" SG_ 778 _12VVoltHigh 1;
+BA_ "GenSigMaxValue" SG_ 778 _12VVoltLow 1;
+BA_ "GenSigMaxValue" SG_ 778 _12VVoltTooLow 1;
+BA_ "GenSigMaxValue" SG_ 778 IgnVoltFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 IgnLineBrek 1;
+BA_ "GenSigMaxValue" SG_ 778 RlyPwrFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 MSDFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 TempSensFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 TempSensAllFail 1;
+BA_ "GenSigMaxValue" SG_ 778 HVILFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 PosRlyWeld 1;
+BA_ "GenSigMaxValue" SG_ 778 NegRlyWeld 1;
+BA_ "GenSigMaxValue" SG_ 778 CellVoltMeasFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 PackVoltMeasFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 VoltMeasInacc 1;
+BA_ "GenSigMaxValue" SG_ 778 PosRlyCantCls 1;
+BA_ "GenSigMaxValue" SG_ 778 NegRlyCantCls 1;
+BA_ "GenSigMaxValue" SG_ 778 PreChrgCantCls 1;
+BA_ "GenSigMaxValue" SG_ 778 CurrMeasInacc 1;
+BA_ "GenSigMaxValue" SG_ 778 CurrSensFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 InsulnFltLvl1 1;
+BA_ "GenSigMaxValue" SG_ 778 InsulnFltLvl2 1;
+BA_ "GenSigMaxValue" SG_ 778 InsulnFltLvl3 1;
+BA_ "GenSigMaxValue" SG_ 778 PreChrgFltLvl1 1;
+BA_ "GenSigMaxValue" SG_ 778 PreChrgFltLvl2 1;
+BA_ "GenSigMaxValue" SG_ 778 PreChrgFltLvl3 1;
+BA_ "GenSigMaxValue" SG_ 778 ShrtCktFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 CrshFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 CANCntFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 CANChkSumFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 CANTmOutFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 WtchDogFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 EEPFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 ICUBattFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 ICUSOCLow 1;
+BA_ "GenSigMaxValue" SG_ 778 ICUInsulnFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 ICUMSDBrekFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 ICUHVILFlt 1;
+BA_ "GenSigMaxValue" SG_ 778 ICUTempOverFlt 1;
+BA_ "GenSigMaxValue" SG_ 784 DchrgLimPwrlvl 7;
+BA_ "GenSigMaxValue" SG_ 784 ChrgLimPwrlvl 7;
+BA_ "GenSigMaxValue" SG_ 784 PosRlyDiagFlag 3;
+BA_ "GenSigMaxValue" SG_ 784 NegRlyDiagFlag 3;
+BA_ "GenSigMaxValue" SG_ 784 PreChrgRlyDiagFlag 3;
+BA_ "GenSigMaxValue" SG_ 784 SAFT_FltLvl 7;
+BA_ "GenSigMaxValue" SG_ 784 PosRlyReq 1;
+BA_ "GenSigMaxValue" SG_ 784 NegRlyReq 1;
+BA_ "GenSigMaxValue" SG_ 784 PreChrgRlyReq 1;
+BA_ "GenSigMaxValue" SG_ 784 PreChrgFltLvl 3;
+BA_ "GenSigMaxValue" SG_ 784 InWtTempDiff 1;
+BA_ "GenSigMaxValue" SG_ 784 SOC_CorFlg 255;
+BA_ "GenSigMaxValue" SG_ 1048 BatPwrEnCmd 3;
+BA_ "GenSigMaxValue" SG_ 1048 CldCtrtCrnk 3;
+BA_ "GenSigMaxValue" SG_ 1048 PDUVolt 4095;
+BA_ "GenSigMaxValue" SG_ 1048 VehSpd 255;
+BA_ "GenSigMaxValue" SG_ 1048 PmpPWMDC 255;
+BA_ "GenSigMaxValue" SG_ 1048 AirCmprActSpd 255;
+BA_ "GenSigMaxValue" SG_ 1048 OutCarTemp 255;
+BA_ "GenSigTimeoutValue" SG_ 1048 OutCarTemp 255;
+BA_ "GenSigMaxValue" SG_ 1048 FanActLvl 3;
+BA_ "GenSigMaxValue" SG_ 1048 HVLdShutFlg 3;
+BA_ "GenSigMaxValue" SG_ 1048 RollCnt 15;
+BA_ "GenSigMaxValue" SG_ 1048 ChkSum 255;
+BA_ "GenSigMaxValue" SG_ 1049 HVILSt 1;
+BA_ "GenSigMaxValue" SG_ 1049 CrshFlg 1;
+BA_ "GenSigMaxValue" SG_ 1052 Batt12VVolt 255;
+BA_ "GenSigMaxValue" SG_ 1052 IgnVolt 255;
+BA_ "GenSigMaxValue" SG_ 1052 HVOffTmSum 65535;
+BA_ "GenSigMaxValue" SG_ 1052 WtchDogRst 1;
+BA_ "GenSigMaxValue" SG_ 1052 BMSIniRdyFlg 3;
+BA_ "GenSigSendType" SG_ 1104 SOHTotlAhClbVal 1;
+BA_ "GenSigSendType" SG_ 1104 SOHTotlAhClbSwt 1;
+BA_ "GenSigMaxValue" SG_ 1104 SOHTotlAhClbSwt 1;
+VAL_ 768 BMSIniRdyFlg 2 "Ok" 1 "Fail" 0 "Default" ;
+VAL_ 768 HVSt 9 "Error" 8 "AfterRun" 7 "ShutDown" 6 "PreChargeFailed" 5 "ShutRequest" 4 "Normal" 3 "PreCharge" 2 "Standby" 1 "Initial" 0 "Idle" ;
+VAL_ 768 PreChrgRlySt 1 "Close" 0 "Open" ;
+VAL_ 768 PosRlySt 1 "Close" 0 "Open" ;
+VAL_ 768 NegRlySt 1 "Close" 0 "Open" ;
+VAL_ 768 HVOffReq 2 "ReqImmed" 1 "ReqNrm" 0 "NoReq" ;
+VAL_ 768 SOCOvrFlg 1 "Yes" 0 "No" ;
+VAL_ 768 CellBalSwt 1 "Yes" 0 "No" ;
+VAL_ 768 BMSFltlvl 5 "Lvl5" 4 "Lvl4" 3 "Lvl3" 2 "Lvl2" 1 "Lvl1" 0 "NoFlt" ;
+VAL_ 768 SOHCorFlg 1 "Yes" 0 "No" ;
+VAL_ 768 ChrgRlySt 1 "Close" 0 "Open" ;
+VAL_ 770 DchrgPwrLimflg 1 "Yes" 0 "No" ;
+VAL_ 770 ChrgPwrLimflg 1 "Yes" 0 "No" ;
+VAL_ 771 PmpSt 10 "Pct_100" 9 "Pct_90" 8 "Pct_80" 7 "Pct_70" 6 "Pct_60" 5 "Pct_50" 4 "Pct_40" 3 "Pct_30" 2 "Pct_20" 1 "Pct_10" 0 "Default" ;
+VAL_ 771 TempBalReq 1 "Yes" 0 "No" ;
+VAL_ 771 CoolCyclValReq 1 "Yes" 0 "No" ;
+VAL_ 771 TempCtrlReq 2 "HighSpd" 1 "LowSpd" 0 "NoReq" ;
+VAL_ 771 FANLvlReq 3 "HighSpd" 2 "MidSpd" 1 "LowSpd" 0 "Off" ;
+VAL_ 778 PakVoltHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 PakVoltTooHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 PakVoltLow 1 "Error" 0 "Normal" ;
+VAL_ 778 PakVoltTooLow 1 "Error" 0 "Normal" ;
+VAL_ 778 CellVoltHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 CellVoltTooHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 CellVoltLow 1 "Error" 0 "Normal" ;
+VAL_ 778 CellVoltTooLow 1 "Error" 0 "Normal" ;
+VAL_ 778 CellVoltDiffHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 CellVoltDiffTooHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 DchrgCurrHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 ChrgCurrHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 TempHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 TempTooHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 TempDiffHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 TempDiffTooHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 InWtTempFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 SOCLow 1 "Error" 0 "Normal" ;
+VAL_ 778 SOCTooLow 1 "Error" 0 "Normal" ;
+VAL_ 778 SOCHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 SOCTooHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 ChrgOverPwr 1 "Error" 0 "Normal" ;
+VAL_ 778 DchrgOverPwr 1 "Error" 0 "Normal" ;
+VAL_ 778 _12VVoltHigh 1 "Error" 0 "Normal" ;
+VAL_ 778 _12VVoltLow 1 "Error" 0 "Normal" ;
+VAL_ 778 _12VVoltTooLow 1 "Error" 0 "Normal" ;
+VAL_ 778 IgnVoltFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 IgnLineBrek 1 "Error" 0 "Normal" ;
+VAL_ 778 RlyPwrFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 MSDFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 TempSensFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 TempSensAllFail 1 "Error" 0 "Normal" ;
+VAL_ 778 HVILFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 PosRlyWeld 1 "Error" 0 "Normal" ;
+VAL_ 778 NegRlyWeld 1 "Error" 0 "Normal" ;
+VAL_ 778 CellVoltMeasFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 PackVoltMeasFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 VoltMeasInacc 1 "Error" 0 "Normal" ;
+VAL_ 778 PosRlyCantCls 1 "Error" 0 "Normal" ;
+VAL_ 778 NegRlyCantCls 1 "Error" 0 "Normal" ;
+VAL_ 778 PreChrgCantCls 1 "Error" 0 "Normal" ;
+VAL_ 778 CurrMeasInacc 1 "Error" 0 "Normal" ;
+VAL_ 778 CurrSensFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 InsulnFltLvl1 1 "Error" 0 "Normal" ;
+VAL_ 778 InsulnFltLvl2 1 "Error" 0 "Normal" ;
+VAL_ 778 InsulnFltLvl3 1 "Error" 0 "Normal" ;
+VAL_ 778 PreChrgFltLvl1 1 "Error" 0 "Normal" ;
+VAL_ 778 PreChrgFltLvl2 1 "Error" 0 "Normal" ;
+VAL_ 778 PreChrgFltLvl3 1 "Error" 0 "Normal" ;
+VAL_ 778 ShrtCktFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 CrshFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 CANCntFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 CANChkSumFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 CANTmOutFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 WtchDogFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 EEPFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 ICUBattFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 ICUSOCLow 1 "Error" 0 "Normal" ;
+VAL_ 778 ICUInsulnFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 ICUMSDBrekFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 ICUHVILFlt 1 "Error" 0 "Normal" ;
+VAL_ 778 ICUTempOverFlt 1 "Error" 0 "Normal" ;
+VAL_ 784 DchrgLimPwrlvl 4 "Lvl4" 3 "Lvl3" 2 "Lvl2" 1 "Lvl1" 0 "NoLim" ;
+VAL_ 784 ChrgLimPwrlvl 4 "Lvl4" 3 "Lvl3" 2 "Lvl2" 1 "Lvl1" 0 "NoLim" ;
+VAL_ 784 PosRlyDiagFlag 2 "CantCls" 1 "Weld" 0 "Ok" ;
+VAL_ 784 NegRlyDiagFlag 2 "CantCls" 1 "Weld" 0 "Ok" ;
+VAL_ 784 PreChrgRlyDiagFlag 2 "CantCls" 1 "Weld" 0 "Ok" ;
+VAL_ 784 SAFT_FltLvl 5 "Lvl5" 4 "Lvl4" 3 "Lvl3" 2 "Lvl2" 1 "Lvl1" 0 "NoFlt" ;
+VAL_ 784 PosRlyReq 1 "Close" 0 "Open" ;
+VAL_ 784 NegRlyReq 1 "Close" 0 "Open" ;
+VAL_ 784 PreChrgRlyReq 1 "Close" 0 "Open" ;
+VAL_ 784 PreChrgFltLvl 3 "Lvl3" 2 "Lvl2" 1 "Lvl1" 0 "NoFlt" ;
+VAL_ 784 InWtTempDiff 1 "Error" 0 "Normal" ;
+VAL_ 1047 TempSensErrFlg 1 "Error" 0 "Normal" ;
+VAL_ 1047 TempSensAllErrFlg 1 "Error" 0 "Normal" ;
+VAL_ 1047 CellVoltMeasErrFlg 1 "Error" 0 "Normal" ;
+VAL_ 1047 PackVoltMeasErrFlg 1 "Error" 0 "Normal" ;
+VAL_ 1048 BatPwrEnCmd 3 "FrcPwrUp" 2 "NrmPwrUp" 1 "PwrDwn" 0 "Default" ;
+VAL_ 1048 CldCtrtCrnk 3 "ReqStrt" 2 "StrtIng" 1 "StrtOk" 0 "Init" ;
+VAL_ 1048 FanActLvl 3 "HighSpd" 2 "MidSpd" 1 "LowSpd" 0 "Off" ;
+VAL_ 1049 HVILSt 1 "On" 0 "Off" ;
+VAL_ 1049 CrshFlg 1 "Yes" 0 "No" ;
+VAL_ 1051 EEPErrFlg 1 "Error" 0 "Normal" ;
+VAL_ 1052 WtchDogRst 1 "Yes" 0 "No" ;
+VAL_ 1052 BMSIniRdyFlg 2 "Ok" 1 "Fail" 0 "Default" ;
+VAL_ 1104 SOHTotlAhClbSwt 1 "Yes" 0 "No" ;
+
